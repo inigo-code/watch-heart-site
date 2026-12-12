@@ -30,7 +30,7 @@
     <div class="doc-face">
       <h1 class="doc-title">Privacy</h1>
       <p class="doc-lede">Your diary is yours. Watch Heart has no ads, no analytics and no tracking. It never sells what you log, and shares it only with friends you add.</p>
-      <p class="doc-date">Effective 28 October 2026 · updated 26 November 2026 for likes and comments</p>
+      <p class="doc-date">Effective 28 October 2026 · updated 12 December 2026 for instant likes and comments</p>
     </div>
 
     <div class="doc-body">
@@ -76,7 +76,8 @@
         <li><b>Stories and photos.</b> Story images are made on your phone. They go only where you share or save them. The app asks for access to your photos only to save a story there. A profile photo is chosen with Android’s photo picker, which shares only the one picture you pick; the app keeps a small square copy.</li>
         <li><b>Your TMDB key</b>, if you add one in Settings, stays on your phone.</li>
         <li><b>The home-screen widget.</b> If you add it, the titles it shows are saved on your phone for it, and Android loads their posters from TMDB.</li>
-        <li><b>Notifications.</b> New-episode, watchlist-release, picks and recap alerts, movie-night reminders, and alerts for likes and comments, are worked out and scheduled on your phone, then shown by Android. For likes and comments, the app asks the server what’s new on your entries and conversations about twice a day. No server sends them. They appear only if you allow notifications, and you can turn each kind off in Settings.</li>
+        <li><b>Notifications.</b> New-episode, watchlist-release, picks and recap alerts, movie-night reminders, and alerts for likes and comments, are worked out and scheduled on your phone, then shown by Android. They appear only if you allow notifications, and you can turn each kind off in Settings.</li>
+        <li><b>Likes and comments, at once.</b> While you’re signed in with friend notifications on, the app gives Watch Heart’s server a push address for your phone, stored with Supabase. When a friend likes or comments on your entry, or replies in a conversation you’re in, the server sends the notification through <a href="https://expo.dev/privacy">Expo</a>’s push service and Google’s <a href="https://firebase.google.com/support/privacy">Firebase Cloud Messaging</a>, which carry its words (who it was, the title, and the start of the comment) to your phone and keep nothing else of your diary. Signing out or turning friend notifications off takes the address back. Phones without Google’s services don’t get a push address; the app then asks the server what’s new each time you open it and about twice a day.</li>
         <li><b>Your country and language</b>, chosen in Settings, stay on your phone. They pick what Home shows first and where-to-watch services.</li>
       </ul>
 
@@ -84,7 +85,7 @@
       <p>The website at <a href="https://watchheart.in/">watchheart.in</a> works with the same account and follows this policy. It has no cookies, ads or analytics.</p>
       <ul>
         <li><b>Kept in your browser.</b> Your sign-in, a copy of your diary so pages open quickly and work through a dropped connection, your look and country settings, your own TMDB key if you add one, and which notifications you’ve already seen. Signing out removes your sign-in; clearing the site’s data in your browser removes the rest.</li>
-        <li><b>Notifications on the website</b> (the bell) are worked out in your browser from your diary, watchlist and friends each time you visit. Nothing is sent to you by email or push.</li>
+        <li><b>Notifications on the website</b> (the bell) are worked out in your browser from your diary, watchlist and friends each time you visit. While the site is open, the server tells your browser the moment a like or comment comes in, on a channel only you can listen to. Nothing is sent to you by email or browser push.</li>
         <li><b>Looking things up.</b> Your browser asks TMDB, TVmaze and OMDb directly, as the app does, so they see your IP address and what you search for, not your diary.</li>
         <li><b>Hosting.</b> The pages are served by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>, which, like any web host, receives your IP address to deliver them.</li>
       </ul>
