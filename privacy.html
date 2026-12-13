@@ -30,7 +30,7 @@
     <div class="doc-face">
       <h1 class="doc-title">Privacy</h1>
       <p class="doc-lede">Your diary is yours. Watch Heart has no ads, no analytics and no tracking. It never sells what you log, and shares it only with friends you add.</p>
-      <p class="doc-date">Effective 28 October 2026 · updated 12 December 2026 for instant likes and comments</p>
+      <p class="doc-date">Effective 28 October 2026 · updated 13 December 2026 for Premium</p>
     </div>
 
     <div class="doc-body">
@@ -51,7 +51,7 @@
       <ul>
         <li>Your email address and your password, which is stored only as a secure hash.</li>
         <li>Your diary entries and watchlist: titles, dates, ratings, reviews, tags, notes, and the episodes you’ve ticked off.</li>
-        <li>Your lists: their names, descriptions and titles.</li>
+        <li>Your lists: their names, descriptions, titles, and the cover and notes you add.</li>
         <li>Your profile, if you fill it in: name, bio, photo, four favourite titles, yearly goal, and what you share with friends. The photo is stored as a small picture in private storage that only your account, and friends you add, can open.</li>
       </ul>
       <p>Each account can read only its own diary; the database refuses everyone else. I don’t read your diary. Your email is used only to sign you in, confirm your account and reset your password.</p>
@@ -68,12 +68,22 @@
       <p><b>Likes and comments.</b> Friends who can see your diary can like an entry and comment on it, and you can reply. Each entry has one conversation, which you and your friends who can see that entry all read, with each person’s name. So when you comment on a friend’s entry, their other friends read your comment and your name too, even if they aren’t your friends; your photo shows only to your own friends. Friends see how many likes an entry has; only you see who liked it. Likes and comments are stored with Supabase, with your account. You can delete any comment on your own entries, and your own comments anywhere. If you stop sharing your diary, nobody else can see your entries or the conversations on them. Deleting your account deletes your likes and comments, and the likes and comments on your entries.</p>
       <p><b>Finding people and suggestions.</b> If you turn on “Let people find me by name”, other people with an account can find you by your name and ask to be friends, and you can be suggested to friends of your friends, who see how many friends you share. If you also turn on “Suggest me to people who watch the same things”, the server compares the titles in your diary with those of others who turned it on too, and suggests you to each other with how many titles you share, never which ones. Both are off until you turn them on.</p>
 
+      <h2>Premium</h2>
+      <p>Premium is optional and sold only in the Google Play version of Watch Heart. Everything that was free stays free.</p>
+      <ul>
+        <li><b>Paying.</b> <a href="https://policies.google.com/privacy">Google Play</a> takes the payment. Watch Heart never sees your card or payment details.</li>
+        <li><b>Checking it.</b> <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> checks your purchase with Google Play for Watch Heart. It receives what you bought, when, whether it renews, and an id for you: a random one, or your Watch Heart account’s id once you’re signed in, so Premium follows you to another phone and to watchheart.in.</li>
+        <li><b>With your account.</b> If you’re signed in, RevenueCat tells Watch Heart’s server, and Supabase keeps a small record with your account: whether you have Premium and until when, your supporter level, how many chais you’ve bought, and whether your badge shows. Only your account can read it.</li>
+        <li><b>Your badge.</b> If you support Watch Heart, a small badge shows beside your name to you and to friends you add, in friends, likes and comments. Turn “Show my badge” off in Settings › Support Heart Apps to hide it everywhere.</li>
+        <li><b>Cancelling.</b> Subscriptions are managed and cancelled in Google Play. Deleting your Watch Heart account deletes the record above, but it doesn’t cancel a subscription: cancel that in Google Play. To ask for a refund, use Google Play’s order history, or write to me.</li>
+      </ul>
+
       <h2>On your phone only</h2>
       <ul>
         <li><b>Fingerprint lock.</b> Android checks your fingerprint or screen lock. The app only learns whether it matched.</li>
         <li><b>Memory photos.</b> A photo you put in a memory story is read on your phone to make the picture. Watch Heart doesn’t keep or upload it; it goes only where you share or save the story.</li>
         <li><b>Imports.</b> Files from Letterboxd, IMDb and other apps are read on your phone. What you import joins your diary like anything else you log.</li>
-        <li><b>Stories and photos.</b> Story images are made on your phone. They go only where you share or save them. The app asks for access to your photos only to save a story there. A profile photo is chosen with Android’s photo picker, which shares only the one picture you pick; the app keeps a small square copy.</li>
+        <li><b>Stories and photos.</b> Story images are made on your phone. They go only where you share or save them. The app asks for access to your photos only to save a story there. A profile photo is chosen with Android’s photo picker, which shares only the one picture you pick; the app keeps a small square copy. The diary book (Premium) is made on your phone the same way, with posters loaded from TMDB, and goes only where you share or save it.</li>
         <li><b>Your TMDB key</b>, if you add one in Settings, stays on your phone.</li>
         <li><b>The home-screen widget.</b> If you add it, the titles it shows are saved on your phone for it, and Android loads their posters from TMDB.</li>
         <li><b>Notifications.</b> New-episode, watchlist-release, picks and recap alerts, movie-night reminders, and alerts for likes and comments, are worked out and scheduled on your phone, then shown by Android. They appear only if you allow notifications, and you can turn each kind off in Settings.</li>
